@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة ontoportal_client للغة APL
 
 مكتبة ontoportal_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ontoportal_client`.
